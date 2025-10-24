@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+
+# Hardhat artifacts
+cache/
+artifacts/
+
+# Typechain artifacts (if used)
+typechain/
+
+# Hardhat Ignition deployment artifacts
+ignition/deployments/chain-31337 # For local Hardhat network deployments
+
+# Test coverage reports
+coverage/
+coverage.json
+
+# Environment variables
+.env
+
+
+# Logs
+*.log
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Hardhat development network files (older versions)
+# .openzeppelin/
